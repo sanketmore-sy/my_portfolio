@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanket More | Portfolio</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Sanket More</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Home -->
+    <section id="home" class="hero-section d-flex align-items-center">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 text-start">
+                <p class="hero-intro">Hi, I’m</p>
+                <h1 class="hero-name">Sanket More</h1>
+                <h2 class="hero-role">Computer Engineering Student</h2>
+                <p class="hero-text">
+                    Second-year Computer Engineering student at PCET University with a strong
+                    foundation in data structures, algorithms, and SQL. Passionate about
+                    building real-world applications.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary btn-lg me-3">View Projects</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="col-lg-5 text-center mt-5 mt-lg-0">
+    <div class="profile-wrapper">
+        <img src=" ./images/profile.png" alt="Sanket More" class="profile-img">
+    </div>
+</div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- About -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">About Me</h2>
+            <p class="section-subtitle text-center">
+                A quick overview of my background and interests.
+            </p>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <!-- glass card wrapper added here -->
+                    <div class="glass-card about-box">
+                        <p>
+                            I am a second-year Computer Engineering student at PCET University
+                            with a CGPA of 7.9. I have completed CS50 courses and certifications
+                            in C++ and SQL, and I actively work on projects that solve practical
+                            problems such as emergency response, database management, and
+                            interactive tools.
+                        </p>
+                        <p>
+                            I enjoy learning data structures and algorithms, exploring databases,
+                            and building applications using technologies like Java, Firebase,
+                            and Unity. I am also involved in academic and extracurricular events,
+                            coding contests, and tech quizzes, where I develop my leadership and
+                            communication skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- Skills -->
+<section id="skills" class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-center">Skills</h2>
+        <p class="section-subtitle text-center">
+            Technical and soft skills I am developing.
+        </p>
+        <div class="row justify-content-center">
+            <div class="col-md-10">
+                <div class="skill-grid">
+                    <!-- Programming & CS -->
+                    <span class="skill-pill">Data Structures & Algorithms (C++)</span>
+                    <span class="skill-pill">C++ Programming</span>
+                    <span class="skill-pill">Java (Android)</span>
+                    
+                    <!-- Databases -->
+                    <span class="skill-pill">SQL & Relational Databases</span>
+                    <span class="skill-pill">MongoDB & Aggregation</span>
+                    
+                    <!-- Tools -->
+                    <span class="skill-pill">Android Studio</span>
+                    <span class="skill-pill">Firebase</span>
+                    <span class="skill-pill">Unity 3D</span>
+                    <span class="skill-pill">Git & GitHub</span>
+                    
+                    <!-- Soft Skills -->
+                    <span class="skill-pill">Time Management</span>
+                    <span class="skill-pill">Leadership</span>
+                    <span class="skill-pill">Effective Communication</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section id="projects" class="section-padding">
+  <div class="container">
+    <h2 class="section-title text-center">Projects</h2>
+    <p class="section-subtitle text-center">
+      Explore my work across different domains.
+    </p>
+
+    <div class="row g-4 mt-4">
+
+      <!-- App Development -->
+      <div class="col-md-4">
+        <a href="./projects/app.html" class="project-category-card">
+          <i class="bi bi-phone"></i>
+          <h4>App Development</h4>
+          <p>Android & AR based real-world applications</p>
+        </a>
+      </div>
+
+      <!-- Data Analytics -->
+      <div class="col-md-4">
+        <a href="./projects/data.html" class="project-category-card">
+          <i class="bi bi-bar-chart-line"></i>
+          <h4>Data Analytics</h4>
+          <p>Python, Pandas & business insights</p>
+        </a>
+      </div>
+
+      <!-- Database -->
+      <div class="col-md-4">
+        <a href="./projects/database.html" class="project-category-card">
+          <i class="bi bi-database"></i>
+          <h4>Database Systems</h4>
+          <p>SQL, schema design & live databases</p>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+ <section id="timeline" class="section-padding dark-timeline">
+    <div class="container">
+        <h2 class="section-title text-center">Education Timeline</h2>
+        <p class="section-subtitle text-center">
+            My academic journey and performance over the years.
+        </p>
+
+        <div class="edu-timeline">
+
+            <div class="edu-step animate-timeline">
+                <div class="edu-icon"><i class="bi bi-mortarboard-fill"></i></div>
+                <div class="edu-card">
+                    <h5>SSC (10th Grade)</h5>
+                    <p>Rayat Shikshan Sanstha, Savnata</p>
+                    <strong>Marks: 89%</strong>
+                    <span class="edu-year">2020 – 2021</span>
+                </div>
+            </div>
+
+            <div class="edu-step animate-timeline">
+                <div class="edu-icon"><i class="bi bi-journal-code"></i></div>
+                <div class="edu-card">
+                    <h5>HSC (12th Grade)</h5>
+                    <p>Mahatma Phule Vidyalaya, Tembhurni</p>
+                    <strong>Marks: 72%</strong>
+                    <span class="edu-year">2022 – 2023</span>
+                </div>
+            </div>
+
+            <div class="edu-step animate-timeline">
+                <div class="edu-icon"><i class="bi bi-laptop"></i></div>
+                <div class="edu-card">
+                    <h5>B.Tech Computer Engineering(pursuing)</h5>
+                    <p>PCET University</p>
+                    <strong>CGPA: 7.9</strong>
+                    <span class="edu-year">2023 – 2027</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Contact</h2>
+            <p class="section-subtitle text-center">
+                Get in touch for projects, internships, or collaborations.
+            </p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <p><strong>Phone:</strong> 7757934229</p>
+                    <p><strong>Email:</strong> <a href="mailto:moresanket898@gmail.com">moresanket898@gmail.com</a></p>
+                    <p>
+                        <strong>GitHub:</strong>
+                        <a href="https://github.com/sanketmore-sy" target="_blank">
+                            github.com/sanketmore-sy
+                        </a>
+                    </p>
+                    <p>
+                        <strong>LeetCode:</strong>
+                        <a href="https://leetcode.com/u/sanketmore875/" target="_blank">
+                            leetcode.com/u/sanketmore875/
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-center">
+        <p>© 2026 Sanket More. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
